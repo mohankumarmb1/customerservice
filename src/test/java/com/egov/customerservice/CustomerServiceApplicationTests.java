@@ -3,7 +3,7 @@ package com.egov.customerservice;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class SocialServiceApplicationTests {
+class CustomerServiceApplicationTests {
 
     //@Test
     void contextLoads() {
